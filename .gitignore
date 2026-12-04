@@ -7,3 +7,5 @@ out
 !.vscode/extensions.json
 tsconfig.web.tsbuildinfo
 tsconfig.node.tsbuildinfo
+tsconfig.tsbuildinfo
+

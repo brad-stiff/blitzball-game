@@ -21,19 +21,27 @@ Press **M** during a match to swap modes. League, scouting, and techs are planne
 
 ## Develop
 
+Desktop (Electron):
+
 ```bash
 npm install
 npm run dev
 ```
 
+Browser:
+
+```bash
+npm run dev:web
+```
+
 ## Build
 
 ```bash
-npm run build
-npm run preview
+npm run build            # web app → dist/
+npm run build:electron   # Electron app → out/
 ```
 
 ## Stack
 
-- Electron + React + TypeScript + Vite (`electron-vite`)
+- Electron + React + TypeScript + Vite (`electron-vite` for desktop, Vite for web)
 - Top-down sphere match engine in `src/game`
